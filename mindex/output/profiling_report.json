@@ -1,0 +1,132 @@
+{
+  "products.csv": {
+    "column_count": 5,
+    "columns": {
+      "category": {
+        "null_count": 5,
+        "null_percentage": 15.62
+      },
+      "product_id": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "product_name": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "supplier_id": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "unit_price": {
+        "max": 245.84,
+        "mean": 119.165625,
+        "min": 0.0,
+        "negative_count": 0,
+        "null_count": 0,
+        "null_percentage": 0.0,
+        "zero_count": 1
+      }
+    },
+    "duplicate_row_count": 1,
+    "name": "products.csv",
+    "row_count": 32
+  },
+  "stores.csv": {
+    "column_count": 7,
+    "columns": {
+      "city": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "opened_date": {
+        "future_date_count": 0,
+        "max_date": "2020-01-15T00:00:00",
+        "min_date": "2006-01-22T00:00:00",
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "region": {
+        "null_count": 2,
+        "null_percentage": 12.5
+      },
+      "state": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "store_id": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "store_name": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "zip_code": {
+        "max": 98036,
+        "mean": 54588.25,
+        "min": 938,
+        "negative_count": 0,
+        "null_count": 0,
+        "null_percentage": 0.0,
+        "zero_count": 0
+      }
+    },
+    "duplicate_row_count": 0,
+    "name": "stores.csv",
+    "row_count": 16
+  },
+  "transactions.csv": {
+    "column_count": 8,
+    "columns": {
+      "customer_id": {
+        "null_count": 40,
+        "null_percentage": 7.92
+      },
+      "product_id": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "quantity": {
+        "max": 5,
+        "mean": 2.623762376237624,
+        "min": -5,
+        "negative_count": 30,
+        "null_count": 0,
+        "null_percentage": 0.0,
+        "zero_count": 5
+      },
+      "store_id": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "total_amount": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "transaction_date": {
+        "future_date_count": 3,
+        "max_date": "2026-06-27T00:00:00",
+        "min_date": "2026-03-05T00:00:00",
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "transaction_id": {
+        "null_count": 0,
+        "null_percentage": 0.0
+      },
+      "unit_price": {
+        "max": 245.84,
+        "mean": 123.83506930693068,
+        "min": 10.53,
+        "negative_count": 0,
+        "null_count": 0,
+        "null_percentage": 0.0,
+        "zero_count": 0
+      }
+    },
+    "duplicate_row_count": 15,
+    "name": "transactions.csv",
+    "row_count": 505
+  }
+}

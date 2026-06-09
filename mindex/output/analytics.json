@@ -1,0 +1,423 @@
+{
+  "top5_stores_net_revenue": [
+    {
+      "store_id": "S008",
+      "net_revenue": 711.24,
+      "store_name": "Galleria at Crystal Run"
+    }
+  ],
+  "month_over_month_revenue_by_category": [
+    {
+      "category": "Apparel",
+      "year_month": "2026-03",
+      "revenue": 8168.57,
+      "pct_change": NaN
+    },
+    {
+      "category": "Apparel",
+      "year_month": "2026-04",
+      "revenue": 5367.52,
+      "pct_change": -34.29
+    },
+    {
+      "category": "Apparel",
+      "year_month": "2026-05",
+      "revenue": 11686.11,
+      "pct_change": 117.72
+    },
+    {
+      "category": "Apparel",
+      "year_month": "2026-06",
+      "revenue": 965.4,
+      "pct_change": -91.74
+    },
+    {
+      "category": "Electronics",
+      "year_month": "2026-03",
+      "revenue": 4015.66,
+      "pct_change": NaN
+    },
+    {
+      "category": "Electronics",
+      "year_month": "2026-04",
+      "revenue": 7851.96,
+      "pct_change": 95.53
+    },
+    {
+      "category": "Electronics",
+      "year_month": "2026-05",
+      "revenue": 12535.39,
+      "pct_change": 59.65
+    },
+    {
+      "category": "Electronics",
+      "year_month": "2026-06",
+      "revenue": 157.39,
+      "pct_change": -98.74
+    },
+    {
+      "category": "Food & Beverage",
+      "year_month": "2026-03",
+      "revenue": 1203.22,
+      "pct_change": NaN
+    },
+    {
+      "category": "Food & Beverage",
+      "year_month": "2026-04",
+      "revenue": 6033.43,
+      "pct_change": 401.44
+    },
+    {
+      "category": "Food & Beverage",
+      "year_month": "2026-05",
+      "revenue": 7902.99,
+      "pct_change": 30.99
+    },
+    {
+      "category": "Home & Garden",
+      "year_month": "2026-03",
+      "revenue": 2199.83,
+      "pct_change": NaN
+    },
+    {
+      "category": "Home & Garden",
+      "year_month": "2026-04",
+      "revenue": 2917.11,
+      "pct_change": 32.61
+    },
+    {
+      "category": "Home & Garden",
+      "year_month": "2026-05",
+      "revenue": 4658.36,
+      "pct_change": 59.69
+    },
+    {
+      "category": "Home & Garden",
+      "year_month": "2026-06",
+      "revenue": 64.05,
+      "pct_change": -98.63
+    },
+    {
+      "category": "Office Supplies",
+      "year_month": "2026-01",
+      "revenue": 711.24,
+      "pct_change": NaN
+    },
+    {
+      "category": "Office Supplies",
+      "year_month": "2026-03",
+      "revenue": 17857.41,
+      "pct_change": 2410.74
+    },
+    {
+      "category": "Office Supplies",
+      "year_month": "2026-04",
+      "revenue": 19181.72,
+      "pct_change": 7.42
+    },
+    {
+      "category": "Office Supplies",
+      "year_month": "2026-05",
+      "revenue": 12284.09,
+      "pct_change": -35.96
+    },
+    {
+      "category": "Office Supplies",
+      "year_month": "2026-06",
+      "revenue": 398.8,
+      "pct_change": -96.75
+    },
+    {
+      "category": "Office Supplies",
+      "year_month": "2026-12",
+      "revenue": 711.24,
+      "pct_change": 78.35
+    },
+    {
+      "category": "(none)",
+      "year_month": "2026-03",
+      "revenue": 7784.66,
+      "pct_change": NaN
+    },
+    {
+      "category": "(none)",
+      "year_month": "2026-04",
+      "revenue": 12226.8,
+      "pct_change": NaN
+    },
+    {
+      "category": "(none)",
+      "year_month": "2026-05",
+      "revenue": 14056.95,
+      "pct_change": NaN
+    },
+    {
+      "category": "(none)",
+      "year_month": "2026-06",
+      "revenue": 848.61,
+      "pct_change": NaN
+    }
+  ],
+  "return_rate_by_store": [
+    {
+      "store_id": "S015",
+      "total_transactions": 26,
+      "returns_transactions": 4,
+      "return_rate": 0.1538,
+      "store_name": "Alderwood Mall",
+      "region": "West",
+      "flag_high_return_rate": true
+    },
+    {
+      "store_id": "S006",
+      "total_transactions": 33,
+      "returns_transactions": 4,
+      "return_rate": 0.1212,
+      "store_name": "Lakeside Shopping Ctr",
+      "region": "South",
+      "flag_high_return_rate": true
+    },
+    {
+      "store_id": "S008",
+      "total_transactions": 45,
+      "returns_transactions": 5,
+      "return_rate": 0.1111,
+      "store_name": "Galleria at Crystal Run",
+      "region": "Northeast",
+      "flag_high_return_rate": true
+    },
+    {
+      "store_id": "S010",
+      "total_transactions": 37,
+      "returns_transactions": 3,
+      "return_rate": 0.0811,
+      "store_name": "Park Place Mall",
+      "region": "West",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S007",
+      "total_transactions": 28,
+      "returns_transactions": 2,
+      "return_rate": 0.0714,
+      "store_name": "Downtown Rochester",
+      "region": "Northeast",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S011",
+      "total_transactions": 35,
+      "returns_transactions": 2,
+      "return_rate": 0.0571,
+      "store_name": "Southpark Meadows",
+      "region": "South",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S001",
+      "total_transactions": 36,
+      "returns_transactions": 2,
+      "return_rate": 0.0556,
+      "store_name": "Eastview Mall",
+      "region": "Northeast",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S002",
+      "total_transactions": 37,
+      "returns_transactions": 2,
+      "return_rate": 0.0541,
+      "store_name": "Marketplace Mall",
+      "region": "Northeast",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S004",
+      "total_transactions": 19,
+      "returns_transactions": 1,
+      "return_rate": 0.0526,
+      "store_name": "Crossroads Center",
+      "region": "Midwest",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S003",
+      "total_transactions": 40,
+      "returns_transactions": 2,
+      "return_rate": 0.05,
+      "store_name": "Greece Ridge Center",
+      "region": "Northeast",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S012",
+      "total_transactions": 24,
+      "returns_transactions": 1,
+      "return_rate": 0.0417,
+      "store_name": "The Domain",
+      "region": "South",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S005",
+      "total_transactions": 30,
+      "returns_transactions": 1,
+      "return_rate": 0.0333,
+      "store_name": "Mall of America",
+      "region": "Midwest",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S013",
+      "total_transactions": 31,
+      "returns_transactions": 1,
+      "return_rate": 0.0323,
+      "store_name": "Cascade Station",
+      "region": NaN,
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S009",
+      "total_transactions": 30,
+      "returns_transactions": 0,
+      "return_rate": 0.0,
+      "store_name": "Tucson Mall",
+      "region": "West",
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S014",
+      "total_transactions": 34,
+      "returns_transactions": 0,
+      "return_rate": 0.0,
+      "store_name": "Lloyd Center",
+      "region": NaN,
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S016",
+      "total_transactions": 2,
+      "returns_transactions": 0,
+      "return_rate": 0.0,
+      "store_name": NaN,
+      "region": NaN,
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S017",
+      "total_transactions": 1,
+      "returns_transactions": 0,
+      "return_rate": 0.0,
+      "store_name": NaN,
+      "region": NaN,
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S018",
+      "total_transactions": 1,
+      "returns_transactions": 0,
+      "return_rate": 0.0,
+      "store_name": NaN,
+      "region": NaN,
+      "flag_high_return_rate": false
+    },
+    {
+      "store_id": "S019",
+      "total_transactions": 1,
+      "returns_transactions": 0,
+      "return_rate": 0.0,
+      "store_name": NaN,
+      "region": NaN,
+      "flag_high_return_rate": false
+    }
+  ],
+  "avg_transaction_value_by_region": [
+    {
+      "region": "Midwest",
+      "avg_transaction_value": 368.58,
+      "transaction_count": 47
+    },
+    {
+      "region": "Northeast",
+      "avg_transaction_value": 380.19,
+      "transaction_count": 173
+    },
+    {
+      "region": "South",
+      "avg_transaction_value": 381.18,
+      "transaction_count": 85
+    },
+    {
+      "region": "West",
+      "avg_transaction_value": 342.44,
+      "transaction_count": 86
+    },
+    {
+      "region": NaN,
+      "avg_transaction_value": 388.33,
+      "transaction_count": 69
+    }
+  ],
+  "top10_customers_by_lifetime_spend": [
+    {
+      "customer_id": "CUST0213",
+      "lifetime_spend": 3077.96,
+      "transaction_count": 4,
+      "avg_order_value": 769.49
+    },
+    {
+      "customer_id": "CUST0170",
+      "lifetime_spend": 2854.52,
+      "transaction_count": 5,
+      "avg_order_value": 570.9
+    },
+    {
+      "customer_id": "CUST0287",
+      "lifetime_spend": 2825.7,
+      "transaction_count": 4,
+      "avg_order_value": 706.42
+    },
+    {
+      "customer_id": "CUST0060",
+      "lifetime_spend": 2414.6,
+      "transaction_count": 2,
+      "avg_order_value": 1207.3
+    },
+    {
+      "customer_id": "CUST0142",
+      "lifetime_spend": 2284.7,
+      "transaction_count": 3,
+      "avg_order_value": 761.57
+    },
+    {
+      "customer_id": "CUST0255",
+      "lifetime_spend": 2181.57,
+      "transaction_count": 5,
+      "avg_order_value": 436.31
+    },
+    {
+      "customer_id": "CUST0186",
+      "lifetime_spend": 1906.56,
+      "transaction_count": 4,
+      "avg_order_value": 476.64
+    },
+    {
+      "customer_id": "CUST0084",
+      "lifetime_spend": 1895.73,
+      "transaction_count": 4,
+      "avg_order_value": 473.93
+    },
+    {
+      "customer_id": "CUST0085",
+      "lifetime_spend": 1886.94,
+      "transaction_count": 4,
+      "avg_order_value": 471.74
+    },
+    {
+      "customer_id": "CUST0118",
+      "lifetime_spend": 1655.79,
+      "transaction_count": 2,
+      "avg_order_value": 827.9
+    }
+  ]
+}
