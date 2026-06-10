@@ -92,7 +92,7 @@ output/
 
 ### Orchestration
 
-- Run the pipeline under an orchestrator such as Airflow, Prefect, or Dagster.
+- Run the pipeline under an orchestrator
 - Break the flow into tasks: ingest raw files, validate schema, clean each source, build dimension tables, load facts, and publish artifacts.
 - Add file existence checks and dependency enforcement so downstream tasks only run when upstream success is confirmed.
 
@@ -117,10 +117,9 @@ output/
 ## What I'd Do Differently with More Time
 
 - Build a dedicated staging layer and separate raw ingestion from warehouse loading.
-- Add a configuration-driven source mapping layer to support additional inputs more easily.
 - Improve date parsing coverage for ambiguous international formats and document format rules clearly.
 - Create a data quality dashboard with issue tracking and time-series trend monitoring.
-- Wrap the ETL logic into a reusable command-line package with better error handling and retry semantics.
+
 
 ## Setup and Run
 
